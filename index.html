@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Random Wheel Picker</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <h1>🎉 Random Wheel Picker</h1>
+
+    <p>
+      Enter names one per line and spin the wheel!
+    </p>
+
+  </header>
+
+  <!-- MAIN -->
+
+  <main class="main-grid">
+
+    <!-- LEFT PANEL -->
+
+    <section class="glass">
+
+      <div class="top-row">
+
+        <h2>Enter Names</h2>
+
+        <span id="nameCount">
+          0 Names
+        </span>
+
+      </div>
+
+      <textarea
+      id="namesInput"
+      placeholder="Ankit&#10;Rahul&#10;Priya&#10;Sneha"
+      ></textarea>
+
+      <!-- BUTTONS -->
+
+      <div class="btn-group">
+
+        <button
+        class="btn purple"
+        id="shuffleBtn"
+        >
+
+          <i class="fa-solid fa-shuffle"></i>
+
+          Shuffle
+
+        </button>
+
+        <button
+        class="btn red"
+        id="clearBtn"
+        >
+
+          <i class="fa-solid fa-trash"></i>
+
+          Clear
+
+        </button>
+
+      </div>
+
+      <!-- NAME LIST -->
+
+      <div class="list-box">
+
+        <h3>Name List</h3>
+
+        <div id="nameList"></div>
+
+      </div>
+
+    </section>
+
+    <!-- RIGHT -->
+
+    <section class="glass right-panel">
+
+      <div class="wheel-wrapper">
+
+        <div class="pointer"></div>
+
+        <canvas
+        id="wheelCanvas"
+        width="600"
+        height="600"
+        ></canvas>
+
+        <button
+        class="center-spin"
+        id="spinBtn"
+        >
+          SPIN
+        </button>
+
+      </div>
+
+      <!-- WINNER -->
+
+      <div class="winner-box">
+
+        <h3>🏆 Winner</h3>
+
+        <h1 id="winnerName">
+          ---
+        </h1>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<!-- POPUP -->
+
+<div
+id="popup"
+class="popup hidden"
+>
+
+  <div class="popup-content">
+
+    <h2>🎉 Winner 🎉</h2>
+
+    <h1 id="popupWinner">
+      ---
+    </h1>
+
+    <button id="closePopup">
+      Close
+    </button>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
